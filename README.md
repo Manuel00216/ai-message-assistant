@@ -2,7 +2,7 @@
 
 An n8n workflow that sorts customer messages and drafts replies with Google Gemini. The owner edits and approves each reply before it is sent.
 
-This is an independent project built with demo data. The business, Sunrise Window Blinds, and its customers are made up.
+This project uses demo data. The business, Sunrise Window Blinds, and its customers are made up.
 
 ![Workflow run where the AI answered and the workflow is waiting for approval](images/run-with-ai.png)
 
